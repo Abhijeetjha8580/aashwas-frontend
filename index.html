@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BP0FMC7FRV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-BP0FMC7FRV');
+</script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "w7zykcgisv");
+</script>
+
+
+<link rel="icon" href="favicon.ico">
+
+     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%2300D1B2'/><stop offset='100%' stop-color='%2314F1D9'/></linearGradient></defs><circle cx='50' cy='50' r='42' fill='none' stroke='url(%23g)' stroke-width='12'/><circle cx='50' cy='50' r='18' fill='url(%23g)'/></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"> 
+  
+  <link rel="stylesheet" href="style.css"/>
+
+<script src="api.js"></script>
+<script src="script.js"></script>
+</head>
+<body>
+
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- NAV -->
+<nav class="nav" id="mainNav">
+  <div class="nav-inner">
+    <a class="logo" href="#" onclick="showPage('home')">
+      <span class="logo-mark">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+          <circle cx="14" cy="14" r="13" stroke="url(#lg1)" stroke-width="1.5"/>
+          <path d="M9 14c0-2.76 2.24-5 5-5s5 2.24 5 5-2.24 5-5 5" stroke="url(#lg1)" stroke-width="1.5" stroke-linecap="round"/>
+          <circle cx="14" cy="14" r="2.5" fill="url(#lg1)"/>
+          <defs>
+            <linearGradient id="lg1" x1="0" y1="0" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#00D1B2"/>
+              <stop offset="1" stop-color="#14F1D9"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </span>
+      Aashwas
+    </a>
+    <div class="nav-links" id="navLinks" role="navigation" aria-label="Main navigation">
+      <a href="#" onclick="event.preventDefault(); showPage('home')">Home</a>
+<a href="#" onclick="event.preventDefault(); showPage('about')">About</a>
+<a href="#" onclick="event.preventDefault(); showPage('how')">How It Works</a>
+<a href="#" onclick="event.preventDefault(); showPage('login')" class="btn btn-outline">Login</a>
+<a href="#" onclick="event.preventDefault(); showPage('signup')" class="btn btn-primary">Start Free Trial</a>
+    </div>
+    <button class="hamburger" id="hamburger" onclick="toggleNav()"
+      aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- PAGE: HOME -->
+<div id="page-home" class="page active">
+
+  <section class="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="hero-grid-overlay"></div>
+
+    <div class="container hero-wrapper">
+
+      <div class="hero-top-badge">
+        <span class="pulse-dot"></span>
+        🇮🇳 Built for 200M+ Indian Families
+      </div>
+
+      <div class="hero-image-center">
+        <div class="image-glow-ring"></div>
+        <div class="image-glow-core"></div>
+        <div class="hero-img-placeholder">
+          <div class="care-illustration">
+            <div class="care-person care-elder">🧓</div>
+            <div class="care-person care-child">🧑</div>
+            <div class="care-connection">
+              <svg width="120" height="60" viewBox="0 0 120 60">
+                <path d="M10,30 Q60,5 110,30" stroke="url(#connGrad)" stroke-width="1.5" fill="none" opacity="0.6"/>
+                <path d="M10,35 Q60,60 110,35" stroke="url(#connGrad)" stroke-width="1" fill="none" opacity="0.3"/>
+                <defs>
+                  <linearGradient id="connGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#00D1B2"/>
+                    <stop offset="100%" stop-color="#14F1D9"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="float-pill float-pill-1">
+          <span class="pill-dot pill-green"></span>
+          Papa responded · 8:14 AM
+        </div>
+        <div class="float-pill float-pill-2">
+          <span>💊</span> Medicine taken ✓
+        </div>
+        <div class="float-pill float-pill-3">
+          <span>😊</span> Mood: Happy today
+        </div>
+      </div>
+
+      <div class="hero-glass-card">
+        <h1 class="hero-title">
+          Your parents said <br>"main theek hoon."
+          <span class="gradient-text"> But are they really?</span>
+        </h1>
+        <p class="hero-subtitle">
+            Aashwas gives you a simple daily reassurance — without calling or bothering them, No app. No device. Just a message.
+        </p>
+
+        <!-- WAITLIST INLINE CAPTURE — catches people who won't do 3 steps -->
+        <div class="hero-waitlist-bar">
+          <input type="email" id="heroEmail" placeholder="Your email — we'll set it up for you" class="hero-email-input"/>
+          <button class="btn btn-primary btn-glow" onclick="submitWaitlist()">
+            Join Early Access
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <p class="waitlist-note" id="waitlistNote">Be among the first 50 families trying Aashwas · No spam · Cancel anytime</p>
+
+        <div class="hero-cta">
+         <a href="#" onclick="showPage('signup')" class="btn btn-outline btn-lg">
+             Set it up for my parents →
+        </a>
+        <a href="#" onclick="event.preventDefault(); showPage('how')" class="btn btn-ghost btn-lg">See How It Works →</a>
+        </div>
+
+            <!-- INLINE DASHBOARD PREVIEW -->
+<div class="inline-dash-preview">
+  <div class="dash-preview-label">
+    <span class="pulse-dot"></span>
+    Live Dashboard Preview
+  </div>
+  <div class="dash-preview-card">
+    <div class="dash-preview-row">
+      <div class="dash-preview-parent">
+        <div class="dp-avatar">🧓</div>
+        <div class="dp-info">
+          <div class="dp-name">Ramesh Papa</div>
+          <div class="dp-location">📍 Agra</div>
+        </div>
+        <div class="dp-status">✅ Responded 8:14 AM</div>
+      </div>
+    </div>
+    <div class="dash-preview-metrics">
+      <div class="dp-metric">
+        <span>😴</span>
+        <div>
+          <small>Sleep</small>
+          <strong>Good</strong>
+        </div>
+      </div>
+      <div class="dp-metric">
+        <span>💊</span>
+        <div>
+          <small>Medicine</small>
+          <strong>Taken ✓</strong>
+        </div>
+      </div>
+      <div class="dp-metric">
+        <span>😊</span>
+        <div>
+          <small>Mood</small>
+          <strong>Happy</strong>
+        </div>
+      </div>
+      <div class="dp-metric">
+        <span>⚠️</span>
+        <div>
+          <small>Flag</small>
+          <strong>Back pain</strong>
+        </div>
+      </div>
+    </div>
+    <div class="dp-summary-pill">
+      📋 AI Summary: Sleep Good · Medicine Taken · ⚠️ Back pain flagged — 3rd day
+    </div>
+  </div>
+</div>
+        
+
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">80M+</span>
+            <span class="stat-label">Urban migrants</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">200M+</span>
+            <span class="stat-label">Families affected</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">365</span>
+            <span class="stat-label">Days of Care</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section" id="how">
+    <div class="container">
+      <div class="section-tag">How It Works</div>
+      <h2 class="section-title">Three steps.<br>Complete peace of mind.</h2>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <div class="step-icon">📱</div>
+          <h3>You Onboard</h3>
+          <p>Add your parent's WhatsApp number, choose their language, and list their medicines. Takes 3 minutes.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <div class="step-icon">🌅</div>
+          <h3>Parents Get a Morning Message</h3>
+          <p>Every morning, Aashwas sends a warm, conversational message in their language. They reply naturally — voice note, text, emoji — whatever feels right.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <div class="step-icon">✅</div>
+          <h3>You Get a Summary</h3>
+          <p>By 9 AM, you have a clear Energy summary. Mood, sleep, medicine, anything unusual. If they don't reply by 10 AM, you get an immediate alert.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-tag">Features</div>
+      <h2 class="section-title">Everything you need.<br>Nothing you don't.</h2>
+      <div class="features-grid">
+        <div class="feature-card feature-card-lg">
+          <div class="feature-icon">🤖</div>
+          <h3>AI Health Summaries</h3>
+          <p>Our AI reads your parent's natural replies and extracts mood, sleep quality, medicine adherence, and pain mentions — even from voice notes.</p>
+          <div class="feature-tags">
+            <span>NLP</span><span>Voice</span><span>Multilingual</span>
+          </div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔔</div>
+          <h3>Smart Alerts</h3>
+          <p>Instant alert if parent doesn't respond. Anomaly detection flags unusual patterns before they become crises.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📊</div>
+          <h3>Energy Trends</h3>
+          <p>Weekly and monthly graphs for mood, sleep, and medicine streaks. Spot patterns over time.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">👨‍👩‍👧‍👦</div>
+          <h3>Family Sharing</h3>
+          <p>Add siblings. Everyone gets the summary. Assign who gets which alerts.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📄</div>
+          <h3>Summarised Reports</h3>
+          <p>Generate a 30-day PDF energy summary in one click — ready to share with the doctor at the next appointment.</p>
+        </div>
+        <div class="feature-card feature-card-lg">
+          <div class="feature-icon">💝</div>
+          <h3>Memory Moments</h3>
+          <p>When your parent shares a story or memory, Aashwas saves it as a family keepsake — a timeline of your parent's voice, preserved forever.</p>
+          <div class="feature-tags">
+            <span>Timeline</span><span>Voice playback</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EMOTIONAL STORY -->
+  <section class="section section-story">
+    <div class="story-glow"></div>
+    <div class="container">
+      <div class="story-layout">
+        <div class="story-text">
+          <div class="section-tag">The Story</div>
+          <h2 class="section-title">The call at 11 PM.</h2>
+          <p class="story-para">
+            Rahul works in Bangalore. His parents live in Agra. Every night before sleep, he picks up the phone — not to chat, but to check. <em>"Did Maa take her medicine? Is Papa's knee okay? They sounded fine yesterday, but..."</em>
+          </p>
+          <p class="story-para">
+            His mother always says <em>"main bilkul theek hoon"</em> — even when she isn't. She doesn't want to worry him. He doesn't want to make her feel watched. Nobody wins.
+          </p>
+          <p class="story-para story-highlight">
+            Aashwas was built for Rahul. And for his parents. So nobody has to choose between love and independence.
+          </p>
+        </div>
+        <div class="story-quote-block">
+          <blockquote>
+            "Technology's highest purpose is not to replace human connection — but to protect it."
+          </blockquote>
+          <cite>— The Aashwas Promise</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <span class="logo-icon">
+          <svg width="22" height="22" viewBox="0 0 28 28" fill="none">
+            <circle cx="14" cy="14" r="13" stroke="url(#lg2)" stroke-width="1.5"/>
+            <path d="M9 14c0-2.76 2.24-5 5-5s5 2.24 5 5-2.24 5-5 5" stroke="url(#lg2)" stroke-width="1.5" stroke-linecap="round"/>
+            <circle cx="14" cy="14" r="2.5" fill="url(#lg2)"/>
+            <defs><linearGradient id="lg2" x1="0" y1="0" x2="28" y2="28"><stop stop-color="#00D1B2"/><stop offset="1" stop-color="#14F1D9"/></linearGradient></defs>
+          </svg>
+        </span> Aashwas
+        <p>Keeping families connected,<br>one morning message at a time.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="#" onclick="showPage('home')">Home</a>
+          <a href="#" onclick="showPage('signup')">Sign Up</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#" onclick="showPage('about')">About</a>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <a href="#">Help Center</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Aashwas. Made with ❤️ in India. | Data encrypted & owned by you.</p>
+      <p class="disclaimer-text">
+        Aashwas is a wellness companion service, not a medical device. It does not diagnose, treat, or monitor any medical condition. Always consult a qualified doctor for health concerns.
+      </p>
+    </div>
+  </footer>
+</div>
+
+<!-- PAGE: LOGIN -->
+<div id="page-login" class="page">
+  <section class="auth-page">
+    <div class="auth-left">
+      <div class="auth-brand" onclick="showPage('home')" style="cursor:pointer">
+        <span class="logo-icon">🌿</span> Aashwas
+      </div>
+      <div class="auth-copy">
+        <h2>Welcome back.</h2>
+        <p>Your parents' morning summaries are waiting for you.</p>
+        <div class="auth-feature-list">
+          <div class="auth-feat">✅ Daily AI health summaries</div>
+          <div class="auth-feat">✅ Smart alerts & anomaly detection</div>
+          <div class="auth-feat">✅ Works on any WhatsApp phone</div>
+        </div>
+      </div>
+    </div>
+    <div class="auth-right">
+      <div class="auth-card">
+        <h3 style="margin-bottom:6px">Sign in to Aashwas</h3>
+        <p class="form-sub">Don't have an account? <a href="#" onclick="showPage('signup')" style="color:var(--accent)">Start free trial →</a></p>
+
+        <div class="form-group" style="margin-top:24px">
+          <label>Email</label>
+          <input type="email" id="loginEmail" placeholder="rahul@example.com"/>
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <div style="position:relative">
+            <input type="password" id="loginPassword" placeholder="Your password"
+              style="width:100%; padding-right:44px"
+              onkeydown="if(event.key==='Enter') handleLogin()"/>
+            <button onclick="togglePasswordVisibility('loginPassword', this)"
+              style="position:absolute;right:12px;top:50%;transform:translateY(-50%);background:none;border:none;color:var(--text2);cursor:pointer;font-size:16px">
+              👁
+            </button>
+          </div>
+        </div>
+
+        <button class="btn btn-primary btn-full" onclick="handleLogin()" id="loginBtn">
+          Sign In →
+        </button>
+
+        <p style="text-align:center;margin-top:16px;font-size:13px;color:var(--text3)">
+          <a href="#" onclick="showPage('signup')" style="color:var(--text2)">Forgot password?</a>
+        </p>
+
+        <div id="loginError" style="display:none;margin-top:16px;padding:12px 16px;background:rgba(255,90,126,0.08);border:1px solid rgba(255,90,126,0.25);border-radius:8px;color:#FF5A7E;font-size:13px"></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- PAGE: SIGNUP / ONBOARDING -->
+<div id="page-signup" class="page">
+  <section class="auth-page">
+    <div class="auth-left">
+      <div class="auth-brand" onclick="showPage('home')" style="cursor:pointer">
+        <span class="logo-icon">🌿</span> Aashwas
+      </div>
+      <div class="auth-copy">
+        <h2>Start in 3 minutes.</h2>
+        <p>Your parents won't need to do anything new. You set it up once — and Aashwas takes care of the rest, every morning.</p>
+        <div class="auth-feature-list">
+          <div class="auth-feat">✅ No app for parents to install</div>
+          <div class="auth-feat">✅ Works on any WhatsApp phone</div>
+          <div class="auth-feat">✅ 14-day free trial</div>
+          <div class="auth-feat">✅ Cancel anytime</div>
+        </div>
+      </div>
+    </div>
+    <div class="auth-right">
+      <div class="auth-card">
+        <div class="steps-indicator">
+          <div class="step-dot active" id="dot-1">1</div>
+          <div class="step-line"></div>
+          <div class="step-dot" id="dot-2">2</div>
+          <div class="step-line"></div>
+          <div class="step-dot" id="dot-3">✓</div>
+        </div>
+
+        <!-- STEP 1: Your Details -->
+        <div class="form-step active" id="form-step-1">
+          <h3>Your Details</h3>
+          <p class="form-sub">We'll send you the daily summaries here.</p>
+          <div class="form-group">
+            <label>Your Full Name</label>
+            <input type="text" placeholder="e.g. Rahul Sharma" id="childName"/>
+          </div>
+          <div class="form-group">
+            <label>Your WhatsApp Number</label>
+            <div class="input-prefix">
+              <span>+91</span>
+              <input type="tel" placeholder="98765 43210" id="childPhone"/>
+            </div>
+          </div>
+          <div class="form-group">
+  <label>Email</label>
+  <input type="email" placeholder="rahul@example.com" id="childEmail"/>
+</div>
+<div class="form-group">
+  <label>Password</label>
+  <div style="position:relative">
+    <input type="password" id="childPassword" placeholder="Min. 8 characters"
+      style="width:100%; padding-right:44px"/>
+    <button onclick="togglePasswordVisibility('childPassword', this)"
+      style="position:absolute;right:12px;top:50%;transform:translateY(-50%);background:none;border:none;color:var(--text2);cursor:pointer;font-size:16px">
+      👁
+    </button>
+  </div>
+  <div id="passwordStrength" style="margin-top:8px;font-size:12px;color:var(--text3)"></div>
+</div>
+<div id="signupError" style="display:none;margin-top:12px;padding:12px 16px;background:rgba(255,90,126,0.08);border:1px solid rgba(255,90,126,0.25);border-radius:8px;color:#FF5A7E;font-size:13px"></div>
+<button class="btn btn-primary btn-full" onclick="nextStep(2)">Continue →</button>
+</div>
+        <!-- STEP 2: Parent Details -->
+        <div class="form-step" id="form-step-2">
+          <h3>Parent's Details</h3>
+          <p class="form-sub">We'll send the morning check-in here.</p>
+          <div class="form-group">
+            <label>Parent's Name</label>
+            <input type="text" placeholder="e.g. Ramesh Sharma" id="parentName"/>
+          </div>
+          <div class="form-group">
+            <label>Parent's WhatsApp Number</label>
+            <div class="input-prefix">
+              <span>+91</span>
+              <input type="tel" placeholder="Parent's number" id="parentPhone"/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Preferred Language</label>
+            <select id="parentLang">
+              <option value="">Select language…</option>
+              <option>Hindi</option><option>Tamil</option><option>Telugu</option>
+              <option>Bengali</option><option>Marathi</option><option>Gujarati</option>
+              <option>Punjabi</option><option>English</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Medicines (optional, comma separated)</label>
+            <input type="text" id="parentMeds" placeholder="e.g. Metformin, Amlodipine"/>
+          </div>
+          <div class="consent-box">
+            <label class="consent-label">
+              <input type="checkbox" id="consentCheck" class="consent-checkbox"/>
+              <span>
+                I understand that <strong>Aashwas is a wellness companion service, not a medical device.</strong> It does not diagnose, treat, or monitor any medical condition. I will consult a qualified doctor for all health concerns.
+              </span>
+            </label>
+          </div>
+          <div class="form-row">
+            <button class="btn btn-ghost" onclick="nextStep(1)">← Back</button>
+            <button class="btn btn-primary" onclick="nextStep(3)">Submit →</button>
+          </div>
+        </div>
+
+        <!-- STEP 3: REAL CONFIRMATION (replaces broken OTP) -->
+        <div class="form-step" id="form-step-3">
+          <div class="confirm-success-icon">🎉</div>
+          <h3>You're on the list!</h3>
+          <p class="form-sub">We've received your details. We're setting up Aashwas for your family and will reach out within 24–48 hours.</p>
+
+          <div class="confirm-details-box" id="confirmDetailsBox">
+            <!-- Filled dynamically by JS -->
+          </div>
+
+          <div class="confirm-next-steps">
+            <div class="confirm-step-item">
+              <span class="confirm-step-num">1</span>
+              <p>We'll WhatsApp you at your number to confirm setup</p>
+            </div>
+            <div class="confirm-step-item">
+              <span class="confirm-step-num">2</span>
+              <p>Your parent gets their first morning message within 48 hrs</p>
+            </div>
+            <div class="confirm-step-item">
+              <span class="confirm-step-num">3</span>
+              <p>You get your first summary the same morning — free for 14 days</p>
+            </div>
+          </div>
+
+          <div class="confirm-share-prompt">
+            <p>Know someone who'd benefit? Share Aashwas 👇</p>
+            <div class="confirm-share-btns">
+              <button class="btn btn-outline btn-sm" onclick="shareWhatsApp()">📲 Share on WhatsApp</button>
+              <button class="btn btn-ghost btn-sm" onclick="copyLink()">🔗 Copy Link</button>
+            </div>
+          </div>
+
+          <button class="btn btn-ghost btn-sm confirm-home-btn" onclick="showPage('home')">← Back to Home</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- PAGE: ABOUT -->
+<div id="page-about" class="page">
+  <section class="section about-page">
+    <div class="hero-glow hero-glow-2"></div>
+    <div class="container">
+      <div class="section-tag">Our Story</div>
+      <h2 class="section-title">Built from a real problem.<br><span class="gradient-text">Not a pitch deck.</span></h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>Aashwas was born from a conversation between friends — all of them migrant professionals, all of them carrying the same quiet guilt. The 10 PM calls. The "main theek hoon" that didn't feel convincing. The helplessness of being 1,000 km away when something went wrong.</p>
+          <p>We built Aashwas because no existing product solved this. Smartwatches require buying new hardware. Apps require teaching aging parents new technology. Video calls require both sides to be free at the same time.</p>
+          <p>WhatsApp is already on every elder's phone.was just makes it work harder — Aash for the whole family.</p>
+        </div>
+        <div class="about-values">
+          <div class="value-card">
+            <span>🕊️</span>
+            <h4>Dignity First</h4>
+            <p>Parents are not patients. They are people. Every message we send is warm, respectful, and conversational.</p>
+          </div>
+          <div class="value-card">
+            <span>🔐</span>
+            <h4>Your Data, Forever Yours</h4>
+            <p>All energy data is stored safely, encrypted, and never sold. You can export or delete it anytime.</p>
+          </div>
+          <div class="value-card">
+            <span>🌐</span>
+            <h4>Platform Independence</h4>
+            <p>WhatsApp is just our delivery pipe. If it were blocked tomorrow, your data and history would be safe with us.</p>
+          </div>
+        </div>
+      </div>
+      <div class="trust-section">
+        <h3>Privacy & Data Protection</h3>
+        <div class="trust-grid">
+          <div class="trust-card">
+            <div class="trust-icon">🧠</div>
+            <h4>Human-Centered AI</h4>
+            <p>Our AI assists, not replaces. Every insight is designed to support families — never to make decisions without you.</p>
+          </div>
+          <div class="trust-card">
+            <div class="trust-icon">🔒</div>
+            <h4>End-to-End Encryption</h4>
+            <p>All energy data will be stored safely. It is never going to be forwarded anywhere.</p>
+          </div>
+          <div class="trust-card">
+            <div class="trust-icon">🚫</div>
+            <h4>Zero Data Selling</h4>
+            <p>We will never sell your family's energy data to advertisers, insurers, or any third party. Ever.</p>
+          </div>
+          <div class="trust-card">
+            <div class="trust-icon">📤</div>
+            <h4>Full Data Portability</h4>
+            <p>Export all your data as JSON or PDF at any time. Delete your account and all data in one click.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="footer-bottom">
+      <p>© 2025 Aashwas. Made with ❤️ in India. | Data encrypted & owned by you.</p>
+      <p class="disclaimer-text">
+        Aashwas is a wellness companion service, not a medical device. It does not diagnose, treat, or monitor any medical condition. Always consult a qualified doctor for health concerns.
+      </p>
+    </div>
+  </footer>
+</div>
+
+<!-- PAGE: HOW IT WORKS -->
+<div id="page-how" class="page">
+
+  <!-- NAV is already fixed/global so it shows automatically -->
+
+  <section class="section about-page">
+    <div class="hero-glow hero-glow-2"></div>
+    <div class="container">
+
+      <div class="section-tag">How It Works</div>
+      <h2 class="section-title">Three steps.<br><span class="gradient-text">Complete peace of mind.</span></h2>
+      <p class="section-sub" style="max-width:600px;">No new app for your parents. No new device. Just WhatsApp — which they already use every day.</p>
+
+      <!-- STEPS DETAIL -->
+      <div class="how-steps-wrap">
+
+        <div class="how-step-card">
+          <div class="how-step-left">
+            <div class="how-step-num">01</div>
+            <div class="how-step-line"></div>
+          </div>
+          <div class="how-step-right">
+            <div class="how-step-icon">📱</div>
+            <h3>You Onboard in 3 Minutes</h3>
+            <p>Sign up on Aashwas and add your parent's WhatsApp number, choose their preferred language (Hindi, Tamil, Telugu, Bengali and more), and optionally list their medicines. That's it — you're done.</p>
+            <div class="how-step-details">
+              <div class="how-detail-pill">✅ No app install for parents</div>
+              <div class="how-detail-pill">✅ Works on any WhatsApp phone</div>
+              <div class="how-detail-pill">✅ 8 Indian languages supported</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="how-step-card">
+          <div class="how-step-left">
+            <div class="how-step-num">02</div>
+            <div class="how-step-line"></div>
+          </div>
+          <div class="how-step-right">
+            <div class="how-step-icon">🌅</div>
+            <h3>Parents Get a Warm Morning Message</h3>
+            <p>Every morning at a time you choose, Aashwas sends a warm, conversational WhatsApp message to your parent in their language. It feels like a caring friend checking in — not a robot form.</p>
+            <div class="how-step-details">
+              <div class="how-detail-pill">💬 Natural conversation, not a form</div>
+              <div class="how-detail-pill">🎙️ They can reply by text or voice note</div>
+              <div class="how-detail-pill">🕗 You choose the check-in time</div>
+            </div>
+            <!-- WHATSAPP MOCKUP -->
+            <div class="how-chat-mockup">
+              <div class="how-chat-header">
+                <span class="how-chat-avatar">🌿</span>
+                <div>
+                  <div class="how-chat-name">Aashwas</div>
+                  <div class="how-chat-status">● Online</div>
+                </div>
+              </div>
+              <div class="how-chat-body">
+                <div class="how-chat-in">
+                  <div class="how-chat-bubble">Namaste Sharmaji 🙏 Aaj kaisi tabiyat hai? Neend acchi aayi? Dawai li aapne?</div>
+                  <div class="how-chat-time">8:00 AM</div>
+                </div>
+                <div class="how-chat-out">
+                  <div class="how-chat-bubble">Haan beta, neend toh acchi aayi. Dawai bhi li subah. Bas thoda kamar dard hai kal se.</div>
+                  <div class="how-chat-time">8:14 AM ✓✓</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="how-step-card">
+          <div class="how-step-left">
+            <div class="how-step-num">03</div>
+            <div class="how-step-line how-step-line-last"></div>
+          </div>
+          <div class="how-step-right">
+            <div class="how-step-icon">✅</div>
+            <h3>You Get a Clear Summary</h3>
+            <p>By 9 AM, you receive a clean AI-powered summary on WhatsApp. Mood, sleep quality, medicine taken or not, and anything unusual — all extracted from your parent's natural reply.</p>
+            <div class="how-step-details">
+              <div class="how-detail-pill">📊 Mood, sleep & medicine tracked</div>
+              <div class="how-detail-pill">⚠️ Unusual patterns flagged instantly</div>
+              <div class="how-detail-pill">🔔 Alert if no reply by 10 AM</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- VIDEO PLACEHOLDER -->
+      <div class="how-video-section">
+        <div class="section-tag">See It In Action</div>
+        <h3 class="section-title" style="font-size:clamp(24px,3vw,36px); margin-bottom:24px;">Watch how Aashwas works</h3>
+        <div class="how-video-wrap">
+          <div class="how-video-placeholder">
+            <div class="how-video-play">▶</div>
+            <p>Demo video coming soon</p>
+            <span>See a real morning check-in conversation</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="how-cta-block">
+        <h3>Ready to get started?</h3>
+        <p>Set up Aashwas for your family in 3 minutes. Free for 14 days.</p>
+        <div class="how-cta-btns">
+          <a href="#" onclick="event.preventDefault(); showPage('signup')" class="btn btn-primary btn-lg btn-glow">
+            Start Free Trial
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#" onclick="event.preventDefault(); showPage('home')" class="btn btn-outline btn-lg">← Back to Home</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-bottom">
+      <p>© 2025 Aashwas. Made with ❤️ in India. | Data encrypted & owned by you.</p>
+      <p class="disclaimer-text">
+        Aashwas is a wellness companion service, not a medical device. It does not diagnose, treat, or monitor any medical condition. Always consult a qualified doctor for health concerns.
+      </p>
+    </div>
+  </footer>
+
+</div>
+
+
+
+<!-- PAGE: CHILD DASHBOARD -->
+<div id="page-dashboard" class="page">
+  <div class="dashboard-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-logo">
+        <span class="logo-icon">🌿</span>
+        <span>Aashwas</span>
+        <button class="sidebar-close" onclick="toggleSidebar()" aria-label="Close sidebar">✕</button>
+      </div>
+      <div class="sidebar-user">
+        <div class="user-avatar">R</div>
+        <div>
+          <div class="user-name">Rahul Sharma</div>
+          <div class="user-plan">Family Plan ✓</div>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="#" class="nav-item active" onclick="switchTab('dash-home', this)"><span class="nav-icon">🏠</span> Dashboard</a>
+        <a href="#" class="nav-item" onclick="switchTab('dash-trends', this)"><span class="nav-icon">📊</span> Health Trends</a>
+        <a href="#" class="nav-item" onclick="switchTab('dash-chat', this)"><span class="nav-icon">💬</span> Conversations</a>
+        <a href="#" class="nav-item" onclick="switchTab('dash-report', this)"><span class="nav-icon">📄</span> Doctor Report</a>
+        <a href="#" class="nav-item" onclick="switchTab('dash-alerts', this)"><span class="nav-icon">🔔</span> Alerts<span class="badge">2</span></a>
+        <a href="#" class="nav-item" onclick="switchTab('dash-family', this)"><span class="nav-icon">👨‍👩‍👧</span> Family Settings</a>
+        <a href="#" class="nav-item" onclick="switchTab('dash-profile', this)"><span class="nav-icon">👤</span> Parent Profile</a>
+        <a href="#" class="nav-item" onclick="switchTab('dash-memory', this)"><span class="nav-icon">💝</span> Memory Moments</a>
+      </nav>
+     <div class="sidebar-footer">
+  <button class="btn btn-ghost btn-sm" onclick="authAPI.logout()" style="width:100%;justify-content:center;color:var(--red)">
+    🚪 Logout
+  </button>
+  <a href="#" onclick="showPage('home')" class="btn btn-ghost btn-sm" style="width:100%;justify-content:center;margin-top:8px">
+    ← Back to Home
+  </a>
+</div>
+    </aside>
+    <div class="dash-main">
+      <div class="dash-topbar">
+        <button class="sidebar-toggle" onclick="toggleSidebar()" aria-label="Open sidebar menu">☰</button>
+        <div class="topbar-title" id="topbarTitle">Dashboard</div>
+        <div class="topbar-right">
+          <div class="alert-chip" onclick="switchTab('dash-alerts', null)">🔔 2 alerts</div>
+          <div class="topbar-avatar">R</div>
+        </div>
+      </div>
+      <div class="dash-tab active" id="dash-home">
+        <div class="dash-content">
+          <h2 class="dash-heading">Good morning, Rahul 👋</h2>
+          <p class="dash-sub">Here's how your parents are doing today.</p>
+          <div class="parent-status-grid">
+            <div class="parent-card">
+              <div class="parent-card-header">
+                <div class="parent-info">
+                  <div class="parent-avatar">🧓</div>
+                  <div><div class="parent-name">Ramesh Sharma (Papa)</div><div class="parent-location">📍 Agra, UP</div></div>
+                </div>
+                <div class="status-chip status-ok">✅ Responded</div>
+              </div>
+              <div class="parent-summary-row">
+                <div class="ps-item"><span>😴</span><div><small>Sleep</small><strong>Good</strong></div></div>
+                <div class="ps-item"><span>💊</span><div><small>Medicine</small><strong>Taken ✓</strong></div></div>
+                <div class="ps-item"><span>😊</span><div><small>Mood</small><strong>Happy</strong></div></div>
+                <div class="ps-item"><span>⚠️</span><div><small>Flag</small><strong>Back pain</strong></div></div>
+              </div>
+              <div class="parent-card-footer">
+                <span class="response-time">Responded at 8:14 AM</span>
+                <a href="#" class="btn btn-ghost btn-sm" onclick="switchTab('dash-chat', null)">View Chat →</a>
+              </div>
+            </div>
+            <div class="parent-card">
+              <div class="parent-card-header">
+                <div class="parent-info">
+                  <div class="parent-avatar">👵</div>
+                  <div><div class="parent-name">Sunita Sharma (Maa)</div><div class="parent-location">📍 Agra, UP</div></div>
+                </div>
+                <div class="status-chip status-ok">✅ Responded</div>
+              </div>
+              <div class="parent-summary-row">
+                <div class="ps-item"><span>😴</span><div><small>Sleep</small><strong>Average</strong></div></div>
+                <div class="ps-item"><span>💊</span><div><small>Medicine</small><strong>Taken ✓</strong></div></div>
+                <div class="ps-item"><span>😌</span><div><small>Mood</small><strong>Calm</strong></div></div>
+                <div class="ps-item"><span>✅</span><div><small>Flag</small><strong>None</strong></div></div>
+              </div>
+              <div class="parent-card-footer">
+                <span class="response-time">Responded at 8:30 AM</span>
+                <a href="#" class="btn btn-ghost btn-sm" onclick="switchTab('dash-chat', null)">View Chat →</a>
+              </div>
+            </div>
+          </div>
+          <div class="metrics-row">
+            <div class="metric-card"><div class="metric-icon">🔥</div><div class="metric-val">24</div><div class="metric-label">Day Streak</div></div>
+            <div class="metric-card"><div class="metric-icon">💊</div><div class="metric-val">96%</div><div class="metric-label">Medicine Adherence</div></div>
+            <div class="metric-card"><div class="metric-icon">⏱️</div><div class="metric-val">8:22 AM</div><div class="metric-label">Avg Response Time</div></div>
+            <div class="metric-card"><div class="metric-icon">🔔</div><div class="metric-val">2</div><div class="metric-label">Pending Alerts</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="dash-tab" id="dash-trends">
+        <div class="dash-content">
+          <h2 class="dash-heading">Health Trends 📊</h2>
+          <div class="trends-controls">
+            <button class="trend-btn active" onclick="setTrendPeriod(this,'7')">7 Days</button>
+            <button class="trend-btn" onclick="setTrendPeriod(this,'30')">30 Days</button>
+            <button class="trend-btn" onclick="setTrendPeriod(this,'90')">90 Days</button>
+          </div>
+          <div class="charts-grid">
+            <div class="chart-card"><div class="chart-title">😴 Sleep Quality — Papa</div><div class="chart-area"><div class="bar-chart" id="sleepChart"></div></div></div>
+            <div class="chart-card"><div class="chart-title">💊 Medicine Streak — Papa</div><div class="chart-area"><div class="bar-chart" id="medChart"></div></div></div>
+            <div class="chart-card chart-full"><div class="chart-title">😊 Mood Score — Past 7 Days (Papa)</div><div class="chart-area"><div class="line-chart" id="moodChart"></div></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="dash-tab" id="dash-chat">
+        <div class="dash-content">
+          <h2 class="dash-heading">Conversation History 💬</h2>
+          <div class="chat-toolbar">
+            <input type="search" placeholder="Search conversations…" class="search-box"/>
+            <input type="date" class="date-filter"/>
+            <button class="btn btn-outline btn-sm">Export CSV</button>
+          </div>
+          <div class="chat-window">
+            <div class="chat-day-label">Today — March 29, 2025</div>
+            <div class="chat-msg chat-msg-in"><div class="chat-bubble">Namaste Sharmaji 🙏 Aaj kaisi tabiyat hai? Neend acchi aayi? Dawai li aapne?</div><div class="chat-meta">Aashwas · 8:00 AM</div></div>
+            <div class="chat-msg chat-msg-out"><div class="chat-bubble">Haan beta, neend toh acchi aayi. Dawai bhi li subah. Bas thoda kamar dard hai kal se.</div><div class="chat-meta">Papa · 8:14 AM ✓✓</div></div>
+            <div class="chat-summary-pill">📋 AI Summary: Sleep Good · Medicine Taken · ⚠️ Back pain flagged</div>
+            <div class="chat-day-label">Yesterday — March 28, 2025</div>
+            <div class="chat-msg chat-msg-in"><div class="chat-bubble">Namaste Sharmaji 🙏 Subah ka pranam! Aaj kaisa feel ho raha hai? Dawai li?</div><div class="chat-meta">Aashwas · 8:00 AM</div></div>
+            <div class="chat-msg chat-msg-out"><div class="chat-bubble">Bilkul theek hoon. Dawai bhi li, neend bhi achhi aayi. Aaj garden mein gaya tha 😊</div><div class="chat-meta">Papa · 8:07 AM ✓✓</div></div>
+            <div class="chat-summary-pill">📋 AI Summary: Sleep Good · Medicine Taken · Mood Excellent 🌟</div>
+          </div>
+        </div>
+      </div>
+      <div class="dash-tab" id="dash-report">
+        <div class="dash-content">
+          <h2 class="dash-heading">Doctor Report 📄</h2>
+          <div class="report-card">
+            <div class="report-icon">📋</div>
+            <div class="report-text">
+              <h3>30-Day Energy Summary</h3>
+              <p>Generate a comprehensive PDF Energy report covering mood, sleep, medicine adherence, and any flagged mood.</p>
+              <div class="report-meta"><span>📅 Period: Mar 1 – Mar 29, 2025</span><span>👤 Patient: Ramesh Sharma</span></div>
+            </div>
+            <button class="btn btn-primary" onclick="showToast('PDF generation coming soon!')">Generate PDF Report</button>
+          </div>
+          <div class="report-preview">
+            <div class="report-preview-header">Report Preview</div>
+            <div class="report-row"><strong>Name:</strong> Ramesh Sharma</div>
+            <div class="report-row"><strong>Period:</strong> March 1 – 29, 2025</div>
+            <div class="report-row"><strong>Medicine Adherence:</strong> 96% (27/28 days)</div>
+            <div class="report-row"><strong>Average Sleep Quality:</strong> Good (6.8/10)</div>
+            <div class="report-row"><strong>Average Mood Score:</strong> Positive (7.4/10)</div>
+            <div class="report-row"><strong>Mood Flagged:</strong> Back pain (3 mentions), fatigue (1 mention)</div>
+            <div class="report-row"><strong>Non-Response Days:</strong> 0</div>
+          </div>
+        </div>
+      </div>
+      <div class="dash-tab" id="dash-alerts">
+        <div class="dash-content">
+          <h2 class="dash-heading">Alerts & Notifications 🔔</h2>
+          <div class="alert-list">
+            <div class="alert-item alert-warn">
+              <div class="alert-icon">⚠️</div>
+              <div class="alert-body"><div class="alert-title">Back Pain — 3rd consecutive mention</div><div class="alert-desc">Papa has mentioned back pain 3 days in a row. This may need attention.</div><div class="alert-time">Today, 9:00 AM</div></div>
+              <div class="alert-actions"><button class="btn btn-outline btn-sm" onclick="resolveAlert(this)">Resolve</button><button class="btn btn-ghost btn-sm">Snooze 1 day</button></div>
+            </div>
+            <div class="alert-item alert-warn">
+              <div class="alert-icon">💊</div>
+              <div class="alert-body"><div class="alert-title">Medicine not confirmed — Maa</div><div class="alert-desc">Maa did not explicitly mention taking medicine. Aashwas sent a gentle follow-up.</div><div class="alert-time">Today, 8:45 AM</div></div>
+              <div class="alert-actions"><button class="btn btn-outline btn-sm" onclick="resolveAlert(this)">Resolve</button><button class="btn btn-ghost btn-sm">Snooze 1 day</button></div>
+            </div>
+            <div class="alert-item alert-resolved">
+              <div class="alert-icon">✅</div>
+              <div class="alert-body"><div class="alert-title">No response — Resolved</div><div class="alert-desc">Papa did not respond on March 25. You followed up and confirmed everything was fine.</div><div class="alert-time">March 25, 10:05 AM</div></div>
+              <span class="resolved-tag">Resolved</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="dash-tab" id="dash-family">
+        <div class="dash-content">
+          <h2 class="dash-heading">Family Settings 👨‍👩‍👧</h2>
+          <div class="settings-section">
+            <h3>Family Members</h3>
+            <div class="member-list">
+              <div class="member-row"><div class="member-avatar">R</div><div class="member-info"><strong>Rahul Sharma</strong> <span class="role-tag">You (Admin)</span><div>rahul@email.com</div></div><span class="alert-chip-green">All alerts</span></div>
+              <div class="member-row"><div class="member-avatar">P</div><div class="member-info"><strong>Priya Sharma</strong> <span class="role-tag">Sister</span><div>priya@email.com</div></div><span class="alert-chip-green">Summary only</span></div>
+            </div>
+            <button class="btn btn-outline btn-sm" onclick="showToast('Invitation sent!')">+ Invite Sibling</button>
+          </div>
+          <div class="settings-section">
+            <h3>Emergency Contacts</h3>
+            <div class="member-row"><div class="member-avatar">D</div><div class="member-info"><strong>Dr. Anil Gupta</strong> <span class="role-tag">Family Doctor</span><div>+91 98765 11111</div></div><button class="btn btn-ghost btn-sm">Edit</button></div>
+            <div class="member-row" style="margin-top:10px"><div class="member-avatar">N</div><div class="member-info"><strong>Neighbour Auntie (Meena)</strong> <span class="role-tag">Neighbour</span><div>+91 98765 22222</div></div><button class="btn btn-ghost btn-sm">Edit</button></div>
+            <button class="btn btn-outline btn-sm" style="margin-top:12px" onclick="showToast('Contact added!')">+ Add Emergency Contact</button>
+          </div>
+        </div>
+      </div>
+      <div class="dash-tab" id="dash-profile">
+        <div class="dash-content">
+          <h2 class="dash-heading">Parent Profile 👤</h2>
+          <div class="profile-card">
+            <div class="profile-avatar-lg">🧓</div>
+            <div class="profile-details">
+              <div class="profile-row"><label>Name</label><input type="text" value="Ramesh Sharma" class="profile-input"/></div>
+              <div class="profile-row"><label>WhatsApp</label><input type="text" value="+91 98765 43210" class="profile-input"/></div>
+              <div class="profile-row"><label>Language</label><select class="profile-input"><option selected>Hindi</option><option>Tamil</option><option>Telugu</option></select></div>
+              <div class="profile-row"><label>Check-in Time</label><input type="time" value="08:00" class="profile-input"/></div>
+              <div class="profile-row"><label>Medicines</label><input type="text" value="Metformin 500mg, Amlodipine 5mg" class="profile-input"/></div>
+              <div class="profile-row"><label>Message Tone</label><select class="profile-input"><option selected>Warm & Casual</option><option>Formal</option><option>Brief</option></select></div>
+              <button class="btn btn-primary" onclick="showToast('Profile saved!')">Save Changes</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="dash-tab" id="dash-memory">
+        <div class="dash-content">
+          <h2 class="dash-heading">Memory Moments 💝</h2>
+          <p class="dash-sub">Stories and memories Papa has shared — saved as family keepsakes.</p>
+          <div class="memory-timeline">
+            <div class="memory-item"><div class="memory-date">March 22, 2025</div><div class="memory-card"><div class="memory-icon">🎙️</div><div class="memory-content"><p>"Aaj garden mein woh purana aam ka ped phool aaya hai. Tumhare dada ne lagaya tha use. Bahut yaadein hain uske saath."</p><div class="memory-tags"><span>Voice note</span><span>Garden</span><span>Family history</span></div></div></div></div>
+            <div class="memory-item"><div class="memory-date">March 18, 2025</div><div class="memory-card"><div class="memory-icon">💬</div><div class="memory-content"><p>"Kal pados waali Sunita ji aai thi. Bata rahi thi ki unka beta bhi Delhi mein kaam karta hai."</p><div class="memory-tags"><span>Text</span><span>Social</span><span>Neighbour</span></div></div></div></div>
+            <div class="memory-item"><div class="memory-date">March 10, 2025</div><div class="memory-card"><div class="memory-icon">🎙️</div><div class="memory-content"><p>"Tumhara janam hua tha to itni baarish thi. Doctor bola tha aaj mat aao, kal aana. Hum ruke nahi — seedha hospital gaye."</p><div class="memory-tags"><span>Voice note</span><span>Family story</span><span>Birth</span></div></div></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="dash-disclaimer">
+        Aashwas is a wellness companion, not a medical device. Always consult a doctor for health concerns.
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE: ADMIN PANEL
+<div id="page-admin" class="page">
+  <div class="dashboard-layout">
+    <aside class="sidebar" id="adminSidebar">
+      <div class="sidebar-logo"><span class="logo-icon">🌿</span><span>Aashwas Admin</span></div>
+      <div class="sidebar-user"><div class="user-avatar" style="background:var(--gold)">A</div><div><div class="user-name">Admin Panel</div><div class="user-plan">Super Admin</div></div></div>
+      <nav class="sidebar-nav">
+        <a href="#" class="nav-item active" onclick="switchAdminTab('admin-users', this)"><span class="nav-icon">👥</span> User Management</a>
+        <a href="#" class="nav-item" onclick="switchAdminTab('admin-templates', this)"><span class="nav-icon">✉️</span> Message Templates</a>
+        <a href="#" class="nav-item" onclick="switchAdminTab('admin-analytics', this)"><span class="nav-icon">📈</span> Analytics</a>
+      </nav>  -->
+      <!-- <div class="sidebar-footer"><a href="#" onclick="showPage('home')" class="btn btn-ghost btn-sm">← Back to Home</a></div>
+    </aside>
+    <div class="dash-main">
+      <div class="dash-topbar"><div class="topbar-title">Admin Panel</div><div class="topbar-right"><span class="alert-chip">⚡ Live</span><div class="topbar-avatar" style="background:var(--gold)">A</div></div></div>
+      <div class="dash-tab active" id="admin-users">
+        <div class="dash-content">
+          <h2 class="dash-heading">User Management 👥</h2>
+          <div class="admin-metrics">
+            <div class="admin-metric"><span>1,247</span><p>Total Families</p></div>
+            <div class="admin-metric"><span>892</span><p>Active Subscriptions</p></div>
+            <div class="admin-metric"><span>2,891</span><p>Parents Monitored</p></div>
+            <div class="admin-metric"><span>₹1.77L</span><p>Monthly Revenue</p></div>
+          </div>
+          <div class="admin-table-wrap">
+            <div class="table-toolbar"><input type="search" placeholder="Search families…" class="search-box"/><select class="date-filter"><option>All Plans</option><option>Free Trial</option><option>Family ₹199</option><option>Premium ₹299</option></select></div>
+            <table class="admin-table">
+              <thead><tr><th>Family</th><th>Plan</th><th>Parents</th><th>Status</th><th>Joined</th><th>Actions</th></tr></thead>
+              <tbody>
+                <tr><td>Sharma Family</td><td><span class="plan-tag plan-family">Family</span></td><td>2</td><td><span class="status-dot green"></span>Active</td><td>Jan 15, 2025</td><td><button class="btn btn-ghost btn-xs">View</button></td></tr>
+                <tr><td>Mehta Family</td><td><span class="plan-tag plan-premium">Premium</span></td><td>3</td><td><span class="status-dot green"></span>Active</td><td>Feb 2, 2025</td><td><button class="btn btn-ghost btn-xs">View</button></td></tr>
+                <tr><td>Iyer Family</td><td><span class="plan-tag plan-trial">Trial</span></td><td>1</td><td><span class="status-dot yellow"></span>Trial</td><td>Mar 20, 2025</td><td><button class="btn btn-ghost btn-xs">View</button></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <div class="dash-tab" id="admin-templates">
+        <div class="dash-content">
+          <h2 class="dash-heading">Message Templates ✉️</h2>
+          <div class="template-grid">
+            <div class="template-card"><div class="template-lang">🇮🇳 Hindi</div><div class="template-type">Morning Check-in</div><div class="template-preview">"Namaste {name}ji 🙏 Aaj kaisi tabiyat hai? Neend acchi aayi? Dawai li aapne?"</div><button class="btn btn-outline btn-sm" onclick="showToast('Template editor coming soon!')">Edit Template</button></div>
+            <div class="template-card"><div class="template-lang">🇮🇳 Tamil</div><div class="template-type">Morning Check-in</div><div class="template-preview">"Vanakkam {name} 🙏 Inru udalnalathu epadi irukkirathu? Marunthu sapitten alla?"</div><button class="btn btn-outline btn-sm" onclick="showToast('Template editor coming soon!')">Edit Template</button></div>
+          </div>
+        </div>
+      </div>
+      <div class="dash-tab" id="admin-analytics">
+        <div class="dash-content">
+          <h2 class="dash-heading">Analytics 📈</h2>
+          <div class="analytics-grid">
+            <div class="chart-card"><div class="chart-title">📈 New Signups (Last 30 days)</div><div class="chart-area"><div class="bar-chart" id="signupChart"></div></div></div>
+            <div class="chart-card"><div class="chart-title">💰 Revenue (Last 6 months)</div><div class="chart-area"><div class="bar-chart" id="revenueChart"></div></div></div>
+            <div class="chart-card"><div class="chart-title">📊 Response Rate by Language</div><div class="chart-area" id="langChart"><div class="lang-bar"><span>Hindi</span><div class="lang-fill" style="width:92%">92%</div></div><div class="lang-bar"><span>Tamil</span><div class="lang-fill" style="width:88%">88%</div></div><div class="lang-bar"><span>Telugu</span><div class="lang-fill" style="width:85%">85%</div></div></div></div>
+            <div class="chart-card"><div class="chart-title">🔄 Churn Rate (Monthly)</div><div class="chart-area"><div class="bar-chart" id="churnChart"></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="dash-disclaimer">
+    Aashwas is a wellness companion, not a medical device. Always consult a doctor for health concerns.
+  </div>
+</div> -->
+
+<div class="toast" id="toast"></div>
+
+</body>
+</html>
