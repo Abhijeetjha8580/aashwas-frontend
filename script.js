@@ -519,3 +519,143 @@ document.addEventListener('DOMContentLoaded', () => {
   initCursorGlow();
   initParallaxBlobs();
 });
+
+// ─── TEST BOT ──────────────────────────────────────────────────────
+
+async function startTestBot() {
+  const name = document.getElementById('botParentName').value || 'Papa';
+  const language = document.getElementById('botLanguage').value || 'hindi';
+  const medicines = document.getElementById('botMedicines').value
+    .split(',').map(m => m.trim()).filter(Boolean);
+
+  const messagesEl = document.getElementById('botMessages');
+  messagesEl.innerHTML = '<div style="text-align:center;color:var(--text3);font-size:13px;">Generating morning message...</div>';
+
+  try {
+    const response = await fetch(`${API_URL}/api/test/morning-message`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ name, language, medicines })
+    });
+
+    const data = await response.json();
+
+    if (data.success) {
+      messagesEl.innerHTML = `
+        <div style="display:flex;flex-direction:column;gap:4px;">
+          <div style="background:var(--surface2);border-radius:0 12px 12px 12px;padding:12px 16px;font-size:14px;max-width:85%;line-height:1.6;">
+            ${data.message}
+          </div>
+          <div style="font-size:11px;color:var(--text3);padding:0 4px;">Aashwas · ${new Date().toLocaleTimeString('en-IN', {hour:'2-digit',minute:'2-digit'})}</div>
+        </div>
+      `;
+
+      // Enable reply input
+      document.getElementById('botReplyInput').disabled = false;
+      document.getElementById('botSendBtn').disabled = false;
+      document.getElementById('botReplyInput').focus();
+
+      // Store context
+      window.botContext = { name, language, medicines };
+    }
+  } catch (error) {
+    messagesEl.innerHTML = `<div style="color:var(--red)">Error: ${error.message}</div>`;
+  }
+}
+
+async function sendBotReply() {
+  const input = document.getElementById('botReplyInput');
+  const reply = input.value.trim();
+  if (!reply) return;
+
+  const messagesEl = document.getElementById('botMessages');
+  const ctx = window.botContext || { name: 'Papa', medicines: [] };
+
+  // Show parent reply
+  messagesEl.innerHTML += `
+    <div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px;">
+      <div style="background:rgba(0,209,178,0.12);border:1px solid rgba(0,209,178,0.2);border-radius:12px 0 12px 12px;padding:12px 16px;font-size:14px;max-width:85%;line-height:1.6;">
+        ${reply}
+      </div>
+      <div style="font-size:11px;color:var(--text3);padding:0 4px;">${ctx.name} · ${new Date().toLocaleTimeString('en-IN', {hour:'2-digit',minute:'2-digit'})}</div>
+    </div>
+  `;
+
+  input.value = '';
+  input.disabled = true;
+  document.getElementById('botSendBtn').disabled = true;
+
+  // Show typing indicator
+  messagesEl.innerHTML += `<div id="typingIndicator" style="color:var(--text3);font-size:13px;padding:4px;">🤖 Analyzing reply...</div>`;
+  messagesEl.scrollTop = messagesEl.scrollHeight;
+
+  try {
+    const response = await fetch(`${API_URL}/api/test/parse-reply`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        reply,
+        name: ctx.name,
+        medicines: ctx.medicines
+      })
+    });
+
+    const data = await response.json();
+
+    // Remove typing indicator
+    document.getElementById('typingIndicator')?.remove();
+
+    if (data.success) {
+      const r = data.result;
+
+      // Show summary in chat
+      const summaryBox = document.getElementById('botSummaryBox');
+      const summaryContent = document.getElementById('botSummaryContent');
+      summaryBox.style.display = 'block';
+
+      summaryContent.innerHTML = `
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px;">
+          <div style="background:var(--bg2);border-radius:10px;padding:12px;">
+            <div style="font-size:11px;color:var(--text3);margin-bottom:4px;">😊 MOOD</div>
+            <div style="font-weight:700;color:var(--text);text-transform:capitalize;">${r.mood} (${r.mood_score}/10)</div>
+          </div>
+          <div style="background:var(--bg2);border-radius:10px;padding:12px;">
+            <div style="font-size:11px;color:var(--text3);margin-bottom:4px;">😴 SLEEP</div>
+            <div style="font-weight:700;color:var(--text);text-transform:capitalize;">${r.sleep_quality} (${r.sleep_score}/10)</div>
+          </div>
+          <div style="background:var(--bg2);border-radius:10px;padding:12px;">
+            <div style="font-size:11px;color:var(--text3);margin-bottom:4px;">💊 MEDICINE</div>
+            <div style="font-weight:700;color:${r.medicine_taken ? 'var(--accent)' : r.medicine_taken === false ? 'var(--red)' : 'var(--text2)'};">
+              ${r.medicine_taken === true ? '✅ Taken' : r.medicine_taken === false ? '❌ Not taken' : '— Not mentioned'}
+            </div>
+          </div>
+          <div style="background:var(--bg2);border-radius:10px;padding:12px;">
+            <div style="font-size:11px;color:var(--text3);margin-bottom:4px;">⚠️ FLAGS</div>
+            <div style="font-weight:700;color:${r.pain_flags?.length ? 'var(--orange)' : 'var(--accent)'};">
+              ${r.pain_flags?.length ? r.pain_flags.join(', ') : '✅ None'}
+            </div>
+          </div>
+        </div>
+        <div style="background:rgba(0,209,178,0.07);border:1px solid rgba(0,209,178,0.16);border-radius:10px;padding:14px;">
+          <div style="font-size:11px;color:var(--accent);font-weight:700;margin-bottom:8px;">📋 AI SUMMARY (sent to child)</div>
+          <div style="font-size:14px;color:var(--text);line-height:1.7;">${r.ai_summary}</div>
+        </div>
+        ${r.is_memory_moment ? `
+        <div style="background:rgba(240,192,96,0.07);border:1px solid rgba(240,192,96,0.2);border-radius:10px;padding:14px;margin-top:10px;">
+          <div style="font-size:11px;color:var(--gold);font-weight:700;margin-bottom:8px;">💝 MEMORY MOMENT DETECTED</div>
+          <div style="font-size:14px;color:var(--text);line-height:1.7;">${r.memory_content}</div>
+        </div>` : ''}
+      `;
+
+      summaryBox.scrollIntoView({ behavior: 'smooth' });
+    }
+
+  } catch (error) {
+    document.getElementById('typingIndicator')?.remove();
+    messagesEl.innerHTML += `<div style="color:var(--red);font-size:13px;">Error: ${error.message}</div>`;
+  }
+
+  input.disabled = false;
+  document.getElementById('botSendBtn').disabled = false;
+  input.focus();
+}
